@@ -1,0 +1,20 @@
+{
+  "name": "ui5-code-list-restriction",
+  "version": "0.1.0",
+  "description": "UI5 library to restrict the values of one dropdown by the selection in other dropdowns, with a maintenance UI for the rules",
+  "license": "Apache-2.0",
+  "keywords": ["ui5", "openui5", "sapui5", "ui5-library", "ui5-control", "dropdown", "dependent-dropdown", "code-list"],
+  "repository": { "type": "git", "url": "git+https://github.com/abasu1996/ui5-code-list-restriction.git" },
+  "homepage": "https://github.com/abasu1996/ui5-code-list-restriction#readme",
+  "bugs": "https://github.com/abasu1996/ui5-code-list-restriction/issues",
+  "files": ["src", "ui5.yaml"],
+  "publishConfig": { "access": "public" },
+  "scripts": {
+    "start": "ui5 serve --open test-resources/io/github/abasu1996/codelist/demo/index.html",
+    "test": "node --test test/node/*.test.js",
+    "test:browser": "ui5 serve --open test-resources/io/github/abasu1996/codelist/qunit/controls.qunit.html",
+    "build": "ui5 build --clean-dest",
+    "prepublishOnly": "npm test"
+  },
+  "devDependencies": { "@ui5/cli": "^4.0.0" }
+}

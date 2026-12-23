@@ -1,0 +1,26 @@
+{
+  "_version": "1.60.0",
+  "sap.app": {
+    "id": "demo.codelist",
+    "type": "application",
+    "title": "Code List Restriction Demo",
+    "applicationVersion": { "version": "1.0.0" }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "deviceTypes": { "desktop": true, "tablet": true, "phone": true }
+  },
+  "sap.ui5": {
+    "dependencies": {
+      "minUI5Version": "1.120.0",
+      "libs": { "sap.ui.core": {}, "sap.m": {}, "sap.ui.layout": {}, "io.github.abasu1996.codelist": {} }
+    },
+    "contentDensities": { "compact": true, "cozy": true },
+    "rootView": {
+      "viewName": "demo.codelist.Main",
+      "type": "XML",
+      "id": "main",
+      "async": true
+    }
+  }
+}

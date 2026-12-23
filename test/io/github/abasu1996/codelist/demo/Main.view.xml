@@ -1,0 +1,45 @@
+<mvc:View
+  controllerName="demo.codelist.Main"
+  displayBlock="true"
+  height="100%"
+  xmlns="sap.m"
+  xmlns:cl="io.github.abasu1996.codelist"
+  xmlns:f="sap.ui.layout.form"
+  xmlns:mvc="sap.ui.core.mvc">
+  <mvc:dependents>
+    <cl:RestrictionManager
+      id="rules"
+      fields="{/fields}"
+      restrictions="{/restrictions}"
+      valuesCleared=".onValuesCleared" />
+  </mvc:dependents>
+  <Page title="Code List Restriction">
+    <IconTabBar expandable="false" class="sapUiResponsiveContentPadding">
+      <items>
+        <IconTabFilter key="form" text="Form">
+          <f:SimpleForm editable="true" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="5" emptySpanM="3">
+            <Label text="Country" />
+            <cl:RestrictedSelect id="country" manager="rules" field="country" selectedKey="{/record/country}" />
+            <Label text="Category" />
+            <cl:RestrictedSelect id="category" manager="rules" field="category" selectedKey="{/record/category}" />
+            <Label text="Supplier Type" />
+            <cl:RestrictedSelect id="supplier" manager="rules" field="supplier" selectedKey="{/record/supplier}" />
+            <Label text="Payment Terms" />
+            <cl:RestrictedSelect id="payment" manager="rules" field="payment" selectedKey="{/record/payment}" />
+          </f:SimpleForm>
+          <Button text="Check" press=".onCheck" />
+        </IconTabFilter>
+        <IconTabFilter key="restrictions" text="Restrictions">
+          <cl:RestrictionEditor id="editor" fields="{/fields}" restrictions="{/restrictions}" change=".onRulesChange" />
+        </IconTabFilter>
+      </items>
+    </IconTabBar>
+    <footer>
+      <OverflowToolbar>
+        <ToolbarSpacer />
+        <Button text="Reset to sample rules" press=".onReset" />
+        <Button text="Save restrictions" type="Emphasized" enabled="{/dirty}" press=".onSave" />
+      </OverflowToolbar>
+    </footer>
+  </Page>
+</mvc:View>

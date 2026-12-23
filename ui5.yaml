@@ -1,0 +1,14 @@
+specVersion: "4.0"
+type: library
+metadata:
+  name: io.github.abasu1996.codelist
+framework:
+  name: OpenUI5
+  version: "1.120.51"
+  libraries:
+    - name: sap.ui.core
+    - name: sap.m
+    - name: sap.ui.layout
+      development: true
+    - name: themelib_sap_horizon
+      development: true

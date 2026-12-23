@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<library xmlns="http://www.sap.com/sap.ui.library.xsd">
+  <name>io.github.abasu1996.codelist</name>
+  <vendor>abasu1996</vendor>
+  <version>${version}</version>
+  <copyright></copyright>
+  <documentation>Restrict the values of one dropdown by the selection in others</documentation>
+  <dependencies>
+    <dependency><libraryName>sap.ui.core</libraryName></dependency>
+    <dependency><libraryName>sap.m</libraryName></dependency>
+  </dependencies>
+</library>

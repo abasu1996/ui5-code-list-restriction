@@ -1,0 +1,58 @@
+{
+  "fields": [
+    {
+      "name": "country",
+      "label": "Country",
+      "codes": [
+        { "code": "IN", "text": "India" },
+        { "code": "DE", "text": "Germany" },
+        { "code": "US", "text": "United States" }
+      ]
+    },
+    {
+      "name": "category",
+      "label": "Category",
+      "codes": [
+        { "code": "HW", "text": "Hardware" },
+        { "code": "SW", "text": "Software" },
+        { "code": "SV", "text": "Services" }
+      ]
+    },
+    {
+      "name": "supplier",
+      "label": "Supplier Type",
+      "codes": [
+        { "code": "LOC", "text": "Local" },
+        { "code": "GLB", "text": "Global" },
+        { "code": "OEM", "text": "Manufacturer" },
+        { "code": "RSL", "text": "Reseller" }
+      ]
+    },
+    {
+      "name": "payment",
+      "label": "Payment Terms",
+      "codes": [
+        { "code": "N15", "text": "Net 15" },
+        { "code": "N30", "text": "Net 30" },
+        { "code": "N60", "text": "Net 60" }
+      ]
+    }
+  ],
+  "restrictions": [
+    {
+      "target": "supplier",
+      "control": "country",
+      "allowed": { "IN": ["LOC", "GLB", "RSL"], "DE": ["GLB", "OEM"] }
+    },
+    {
+      "target": "supplier",
+      "control": "category",
+      "allowed": { "HW": ["OEM", "RSL"], "SW": ["GLB", "RSL"], "SV": ["LOC", "GLB"] }
+    },
+    {
+      "target": "payment",
+      "control": "supplier",
+      "allowed": { "LOC": ["N15", "N30"], "OEM": ["N60"] }
+    }
+  ]
+}
