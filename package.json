@@ -1,5 +1,5 @@
 {
-  "name": "ui5-code-list-restriction",
+  "name": "@animb1996/ui5-code-list-restriction",
   "version": "0.1.0",
   "description": "UI5 library to restrict the values of one dropdown by the selection in other dropdowns, with a maintenance UI for the rules",
   "license": "Apache-2.0",

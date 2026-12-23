@@ -13,7 +13,7 @@ A UI5 library that restricts the values of one dropdown by the selection in othe
 ## Install
 
 ```bash
-npm install ui5-code-list-restriction
+npm install @animb1996/ui5-code-list-restriction
 ```
 
 Add the library to your app's `manifest.json`:
